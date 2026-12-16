@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JACKOTO - Premium motorcycle parts and touring accessories.">
+  <title>JACKOTO | Premium Touring Gear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">FREE CONSULTATION • PARTS & GEAR FOR EVERY RIDE</div>
+  <header class="header">
+    <a class="logo" href="#"><span>JACK</span><b>OTO</b><small>RIDE BEYOND LIMITS</small></a>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#categories">Kategori</a><a href="#products">Produk</a><a href="#about">Tentang</a><a href="#contact">Kontak</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Cari">⌕</button>
+      <button class="cart-btn" id="cartOpen">KERANJANG <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ENGINEERED FOR THE JOURNEY</p>
+        <h1>GEAR UP.<br><em>RIDE FURTHER.</em></h1>
+        <p class="hero-copy">Perlengkapan touring dan aksesoris pilihan untuk perjalanan yang lebih nyaman, aman, dan penuh karakter.</p>
+        <div class="hero-buttons"><a class="btn btn-gold" href="#products">JELAJAHI PRODUK <span>↗</span></a><a class="text-link" href="#categories">LIHAT KATEGORI</a></div>
+      </div>
+      <div class="hero-stamp"><strong>J</strong><span>JACKOTO<br>TOURING DIVISION</span></div>
+      <div class="hero-bottom"><span>01 / PREMIUM MOTORCYCLE ACCESSORIES</span><span>BUILT FOR EVERY ROAD</span></div>
+    </section>
+
+    <section class="benefits">
+      <div><b>01</b><span><strong>PRODUK PILIHAN</strong><small>Kurasi aksesoris berkualitas</small></span></div>
+      <div><b>02</b><span><strong>KONSULTASI PRODUK</strong><small>Bantu cek kecocokan motor</small></span></div>
+      <div><b>03</b><span><strong>ORDER MUDAH</strong><small>Pemesanan langsung via WhatsApp</small></span></div>
+      <div><b>04</b><span><strong>TOURING READY</strong><small>Siap temani perjalananmu</small></span></div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR SETUP</p><h2>KATEGORI <em>PRODUK</em></h2></div><p>Upgrade motor, lengkapi perjalanan.</p></div>
+      <div class="category-grid">
+        <button class="category-card cat-brake" data-filter="Rem"><span>01 / BRAKE SYSTEM</span><strong>Brake<br>System</strong><i>↗</i></button>
+        <button class="category-card cat-box" data-filter="Box"><span>02 / TOURING STORAGE</span><strong>Top & Side<br>Box</strong><i>↗</i></button>
+        <button class="category-card cat-bracket" data-filter="Breket"><span>03 / MOUNTING</span><strong>Bracket &<br>Breket</strong><i>↗</i></button>
+        <button class="category-card cat-exhaust" data-filter="Knalpot"><span>04 / EXHAUST</span><strong>Exhaust<br>System</strong><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div><p class="eyebrow">THE TOURING ESSENTIALS</p><h2>YOUR BIKE.<br><em>YOUR ADVENTURE.</em></h2><p>Temukan part dan aksesoris yang sesuai dengan gaya berkendaramu.</p><a class="btn btn-outline" href="#products">SHOP COLLECTION ↗</a></div>
+      <div class="promo-mark">J<span>O</span></div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="section-heading"><div><p class="eyebrow">CURATED FOR RIDERS</p><h2>PRODUK <em>JACKOTO</em></h2></div><p>Produk unggulan untuk kebutuhan motor dan touring.</p></div>
+      <div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="Semua">Semua</button><button class="filter" data-filter="Rem">Rem</button><button class="filter" data-filter="Box">Top Box</button><button class="filter" data-filter="Breket">Breket</button><button class="filter" data-filter="Knalpot">Knalpot</button><button class="filter" data-filter="Aksesoris">Aksesoris</button></div><input id="searchInput" type="search" placeholder="Cari produk..."></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="brand-strip"><p>MADE FOR THE ROAD</p><div>ADVENTURE <span>•</span> TOURING <span>•</span> PERFORMANCE <span>•</span> STYLE</div></section>
+
+    <section class="about section" id="about"><div class="about-image"></div><div><p class="eyebrow">MORE THAN ACCESSORIES</p><h2>RIDE WITH<br><em>CONFIDENCE.</em></h2><p>JACKOTO hadir untuk rider yang ingin mempersiapkan motornya dengan perlengkapan fungsional dan tampilan berkarakter. Pilih produk, tanyakan kecocokan, lalu pesan dengan praktis melalui WhatsApp.</p><a class="text-link" href="#contact">KENALI JACKOTO ↗</a></div></section>
+  </main>
+
+  <footer id="contact"><div class="footer-main"><div class="logo footer-logo"><span>JACK</span><b>OTO</b><small>RIDE BEYOND LIMITS</small></div><div><h3>EXPLORE</h3><a href="#products">Produk</a><a href="#categories">Kategori</a><a href="#about">Tentang Kami</a></div><div><h3>CONTACT</h3><p>Butuh bantuan memilih produk?</p><a id="contactWa" href="#">Chat WhatsApp ↗</a><p class="muted">Instagram: @jackoto.id</p></div><div><h3>JACKOTO JOURNAL</h3><p>Gear up for your next journey.</p><span class="muted">Premium Motorcycle Parts & Touring Gear</span></div></div><div class="copyright">© 2026 JACKOTO. ALL RIGHTS RESERVED. <span>RIDE SAFE. RIDE FAR.</span></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel"><div class="cart-head"><h2>KERANJANG</h2><button id="cartClose">✕</button></div><div id="cartItems" class="cart-items"><p class="empty">Keranjang masih kosong.</p></div><div class="cart-foot"><div><span>Subtotal</span><strong id="cartTotal">Rp0</strong></div><button class="btn btn-gold full" id="checkoutBtn">CHECKOUT VIA WHATSAPP ↗</button><small>Pesanan akan dikirim sebagai pesan WhatsApp untuk konfirmasi admin.</small></div></aside>
+  <a class="floating-wa" id="floatingWa" href="#" target="_blank" aria-label="WhatsApp">✆</a>
+  <script src="script.js"></script>
+</body>
+</html>
